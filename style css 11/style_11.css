@@ -1,0 +1,278 @@
+:root {
+    --peach: #ffdad9;
+    --dark: #2f4f4f;
+    --cyan: #e0ffff;
+    --brown: #3e2723;
+    --green: #25d366;
+}
+* {
+    box-sizing: border-box;
+}
+html, body {
+    padding: 0;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.teks {
+    text-align: justify;
+}
+#nav-container {
+    background-color: var(--cyan);
+    position: sticky;
+    top: 0px;
+}
+.nav-flex {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    height: 60px;
+}
+.nav-flex label, #logo {
+    display: none;
+}
+nav ul {
+    list-style-type: none;
+    display: flex;
+    padding: 0;
+    margin: 0;
+}
+nav ul li a {
+    display: block;
+    color: var(--dark);
+    padding: 0 16px;
+    text-decoration: none;
+    text-transform: uppercase;
+    line-height: 60px;
+}
+nav ul li a:hover {
+    background-color: var(--peach);
+    transition: all 0.5s;
+}
+.nav-brand h2 {
+    margin: 15px 0 0 11px;
+    color: var(--dark);
+}
+.banner {
+    width: 100%;
+    overflow: hidden;
+}
+.banner img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+#hero-container {
+    /* background-image: url(../image/logo_kkn_main2.png); */
+    /* height: 25vh;
+    background-repeat: no-repeat;
+    background-size: contain;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-attachment: fixed; */
+}
+main {
+    width: 80%;
+    margin: auto;
+}
+
+/* about */
+#about h1 {
+    color: var(--dark);
+    text-align: center;
+    margin-top: 80px;
+}
+#about .about-deskripsi {
+    text-align: center;
+    color: var(--dark);
+}
+.about-flex {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin: 30px auto;
+}
+.about-image {
+    width: 300px;
+    background-color: pink;
+    box-shadow: 0px 0px 20px -10px;
+    padding: 20px;
+    margin-top: 30px;
+    text-align: center;
+    border-radius: 10px;
+}
+.about-image, .about-text {
+    width: 50%;
+    margin: 15px;
+}
+.about-image img {
+    width: 100%;
+    object-fit: cover;
+}
+
+/* versi tablet */
+@media screen and (max-width:768px) {
+    /* tampilkan ikon logo */
+    #nav-container .nav-flex label {
+        display: inline-block;
+        color: var(--dark);
+        font-style: normal;
+        font-size: 32px;
+        padding: 8px;
+    }
+    /* susun ulang menu menjadi vertikal */
+    #nav-container .nav-flex {
+        width: 100%;
+    }
+    nav ul {
+        flex-direction: column;
+        width: 100%;
+        position: absolute;
+        top: 60px;
+        left: 0;
+    }
+    nav ul li a {
+        display: block;
+        color: var(--dark);
+        background-color: var(--cyan);
+        padding: 0 30px;
+        height: auto;
+    }
+    /* pindahkan posisi brand ke-kanan, dan perkecil */
+    .nav-brand h2 {
+        position: absolute;
+        right: 20px;
+    }
+    /* untuk menampilkan atau menyembunyikan menu */
+    #nav-container nav {
+        display: none;
+    }
+    /* menampilkan menu ketika teks garis tiga diklik */
+    #nav-container .nav-flex input:checked ~ nav {
+        display: flex;
+    }
+    /* about */
+    .about-flex {
+        flex-direction: column;
+    }
+    .about-image, .about-text {
+        width: auto;
+    }
+
+    /* services our fitur */
+    .services-items {
+        width: 50%;
+
+    }
+}
+/* smartphone */
+@media screen and (max-width:481px) {
+    /* service */
+    .services-items {
+    width: 100%;
+    }
+}
+
+/* tag kkn */
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.info {
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.info-panel {
+    margin-top: 50px;
+    text-align: center;
+}
+.judul-panel {
+    font-size: 20px;
+    font-weight: bold;
+}
+.info-panel p {
+    font-size: 15px;
+}
+.info-panel .fab {
+    font-size: 40px;
+    color: orangered;
+    margin-bottom: 20px;
+}
+.kegiatan {
+    background-color: azure;
+    margin-top: 50px;
+}
+.header {
+    padding-top: 50px;
+    text-align: center;
+}
+.header hr {
+    width: 20%;
+    margin: auto;
+    border: 2px solid black;
+    margin-top: 5px;
+}
+.container-testi {
+    margin-top: 50px;
+    width: 100%;
+}
+.testimoni-flex {
+    display: flex;
+    margin-top: 50px;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.testi-items {
+    width: 300px;
+    background-color: pink;
+    box-shadow: 0px 0px 20px -10px;
+    padding: 20px;
+    margin-top: 30px;
+    text-align: center;
+    border-radius: 10px;
+}
+.testi-items img {
+    width: 30%;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+.testi-items p {
+    font-size: 15px;
+    margin-top: 50px;
+}
+.container-footer {
+    margin-top: 50px;
+    background-color: pink;
+}
+.footer-flex {
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 20px;
+}
+.footer-items-logo {
+    width: 400px;
+}
+.footer-items-logo img {
+    width: 100px;
+    border-radius: 50%;
+}
+.footer-items-teks {
+    width: 600px;
+    text-align: right;
+}
+.footer-items-teks p {
+    color: black;
+    font-size: 15px;
+    line-height: 20px;
+}
+.footer-items-teks .fab {
+    color: orangered;
+    font-size: 20px;
+    margin-top: 20px;
+}
